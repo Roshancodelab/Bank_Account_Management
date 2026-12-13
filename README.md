@@ -40,3 +40,6 @@ This is an educational project using predefined sample customer records and in-m
 
 Author
 Roshan Kumar pandit 
+
+Project Status
+Completed – Version 1.0
